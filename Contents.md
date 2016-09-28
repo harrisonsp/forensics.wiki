@@ -1,6 +1,6 @@
 
 * [[The Poor Man's FTP: Netcat|Netcat]]
-* [[Windows and Windows Sysinternals tools | Windows Tools]]
+* [[Windows Tools | Windows Tools]]
     * Sysinternal fport
     * Sysinternals PsLoggedon
     * Sysinternals Pslist 
