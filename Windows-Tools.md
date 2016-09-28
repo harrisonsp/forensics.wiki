@@ -1,5 +1,5 @@
 ### Windows Sysinternals
-**Note: These are old versions of the tools, like Windows XP old!**
+**Note: These are old versions of the tools...like Windows XP old!**
 
 * Sysinternal tool: “fport.exe”
 * Sysinternals PsLoggedon version 1.35.0.0
