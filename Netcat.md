@@ -23,4 +23,4 @@ Be aware of the correct command line commands used to call the trusted copy/vers
 * [Windows executable] (https://joncraton.org/blog/46/netcat-for-windows/)
 
 ### Further Reading
-* [Great Digital Ocean Tutorial](https://www.digitalocean.com/community/tutorials/how-to-use-netcat-to-establish-and-test-tcp-and-udp-connections-on-a-vps)
+* Very thorough [Digital Ocean tutorial](https://www.digitalocean.com/community/tutorials/how-to-use-netcat-to-establish-and-test-tcp-and-udp-connections-on-a-vps)
