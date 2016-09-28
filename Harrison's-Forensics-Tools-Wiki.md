@@ -1,11 +1,3 @@
-# Welcome to Harrison's Forensics Tools Wiki!
-
-This project started while I was an undergrad at BYU in the class IT 566 Cyber Forensics. I will provide information and my opinions about various tools often used in forensic investigations.
-
-Comments, corrections, updates, and questions are appreciated!
-
-***
-
 ## Tools
 
 * [[The Poor Man's FTP: Netcat|netcat]]
