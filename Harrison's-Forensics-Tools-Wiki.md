@@ -4,4 +4,4 @@ This project started while I was an undergrad at BYU in the class IT 566 Cyber F
 
 Comments, corrections, updates, and questions are appreciated!
 ***
-[[Get Started | Index ]]
+[[Get Started | Contents ]]
