@@ -1,4 +1,3 @@
-## Tools
 
 * [[The Poor Man's FTP: Netcat|netcat]]
 * [[Various Windows and Windows Sysinternals tools | sysinternals]]
