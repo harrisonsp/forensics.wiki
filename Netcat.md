@@ -17,7 +17,7 @@ I like using netcat for quick transfers of files and data. It is quick and easy 
 
 Be aware of the correct command line commands used to call the trusted copy/version of the tool: "nc", "netcat", "ncat" (Windows) etc.
 
-### Sources
+### Download Sources
 * [Ubuntu Package](http://packages.ubuntu.com/search?keywords=netcat)
 * [Nmap: Windows or *nix] (https://nmap.org/download.html)
 * [Windows executable] (https://joncraton.org/blog/46/netcat-for-windows/)
