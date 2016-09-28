@@ -11,9 +11,9 @@
     * ADPlus
 * [[Various Linux system tools: Ubuntu 12.04| Ubuntu 12.04 Tools]]
     * cat 
-    * lsmod (sudo)
-    * lsof -n
-    * netstat -anp
+    * lsmod
+    * lsof
+    * netstat
     * ps
 * [[SANS SIFT workstation | SIFT]]
 
