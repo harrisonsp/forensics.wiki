@@ -5,3 +5,12 @@ This project started while I was an undergrad at BYU in the class IT 566 Cyber F
 Comments, corrections, updates, and questions are appreciated!
 ***
 [[Get Started | Contents ]]
+
+
+## Format
+* Tool Name
+* Description
+* My personal review
+* My personal notes on usage
+* Source URL (if applicable)
+* Local Source (if applicable)
