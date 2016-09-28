@@ -4,7 +4,7 @@
 A simple tool that creates TCP connections between machines, **netcat** provides a way to transfer data from the victim host to the forensic workstation with minimal impact on the victim machine.
 
 ### Personal Review
-I like using netcat for quick transfers of files and data. It is quick and easy to [install](https://www.howtoinstall.co/en/ubuntu/precise/netcat)on Ubuntu 12.04 and most other operating systems. Netcat makes it easy to setup a listener on the workstation and directly save the output of a command to a text file on the forensic workstation. It can also be handy to spin up a quick chat session with a peer from the victim machine. Also, who knew it could be used to scan for open ports or serve a simple webpage?!
+I like using netcat for quick transfers of files and data. It is quick and easy to [install](https://www.howtoinstall.co/en/ubuntu/precise/netcat) on Ubuntu 12.04 and most other operating systems. Netcat makes it easy to setup a listener on the workstation and directly save the output of a command to a text file on the forensic workstation. It can also be handy to spin up a quick chat session with a peer from the victim machine. Also, who knew it could be used to scan for open ports or serve a simple webpage?!
 
 ### Usage Notes
 * Set up a verbose-mode listener on the workstation on port 2222:
