@@ -12,7 +12,7 @@ The "cat" command allows the user to "concatenate files and print on the standar
 
 The command is similar to the "type" command on Windows operating systems. I like to use "cat" when I need to view the contents of a file without modifying it or when the file is rather long. Sometimes the "less" or "tail" commands are preferable, but "cat" is particularly handy in forensics for channeling the content of a suspicious file from the victim host to the forensic workstation through a [[netcat| Netcat]] listener.
 
-    victim@192.168.36.23$ cat etc/sbin/badMaliciousScript.sh > 192.168.32.12 2222
+    victim@192.168.36.23$ cat /etc/sbin/badMaliciousScript.sh > 192.168.32.12 2222
 
 ***
 
