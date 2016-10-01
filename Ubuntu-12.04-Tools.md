@@ -69,4 +69,7 @@ This handy command shows a snapshot of running processes. A forensic analyst sho
 
 The command `ps aux` is in BSD syntax and revealed the following about the python process 872 seen above:
 
+    root       872  0.0  0.8  13308  8908 ?        Ss   16:54   0:00 python /usr/sbin/rc-sysconf.py
+
+
 
