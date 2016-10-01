@@ -22,3 +22,15 @@ The command is similar to the "type" command on Windows operating systems. I lik
     master@192.168.32.12$
 
 The "cat" command allowed me to read the contents of a malicious file with minimal impact on the victim machine and no threat to the forensic workstation.
+
+
+## lsmod
+
+This command shows the loadable kernel modules that are currently loaded on the operating system. Kernel modules provide extensions for the operating system to support hardware, file systems, or system calls. For more information about loadable kernel modules, see the [wikipedia page](https://en.wikipedia.org/wiki/Loadable_kernel_module). 
+
+In cyber forensics, this command is helpful to determine if the core of the computer's operating system, the kernel, has been compromised by naming the extensions that should work with the computer hardware or file system.
+
+The output of this command shows what modules interact with the kernel. A malicious kernel module would show up in this list unless concealed with the name of a legitimate kernel module. If that is suspected, live investigation on the victim host would not be sufficient to yield confirming evidence.
+
+##
+
