@@ -1,4 +1,4 @@
-###SANS SIFT 3 Workstation
+##SANS SIFT 3 Workstation
 
 ###Description
 This virtual machine based on Ubuntu 14.04 is a free forensic toolkit made by various forensics experts from [SANS Institute](https://www.sans.org/about/).
