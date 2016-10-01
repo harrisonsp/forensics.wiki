@@ -28,9 +28,20 @@ The "cat" command allowed me to read the contents of a malicious file with minim
 
 This command shows the loadable kernel modules that are currently loaded on the operating system. Kernel modules provide extensions for the operating system to support hardware, file systems, or system calls. For more information about loadable kernel modules, see the [wikipedia page](https://en.wikipedia.org/wiki/Loadable_kernel_module). 
 
-In cyber forensics, this command is helpful to determine if the core of the computer's operating system, the kernel, has been compromised by naming the extensions that should work with the computer hardware or file system.
+In cyber forensics, this command is helpful to determine if the core of the computer's operating system, the kernel, has been compromised by naming the extensions that should work with the computer hardware or file system. Be sure to run the command with sudo privileges to access all applicable information.
 
 The output of this command shows what modules interact with the kernel. A malicious kernel module would show up in this list unless concealed with the name of a legitimate kernel module. If that is suspected, live investigation on the victim host would not be sufficient to yield confirming evidence.
 
-##
+##lsof
 
+This command lists the open files for all processes and can show what ports have an active network connection. The "-n" handle provides numeric addresses of hosts rather than host names, which prevents a spoofed host name from concealing the true identity of a network connection.
+
+The open files for processes are important to investigate because these indicate the file system location of code being executed and under which user that is occurring. If a suspicious process is running, this command will point the forensic investigator to the executable file itself.
+
+This example shows that a python command has an active TCP session on port 55946.
+
+`python   909     root    3u     IPv4      17696      0t0      TCP 192.168.185.237:55946->192.168.241.3:56603 (ESTABLISHED)`
+
+This example shows where the execution of the application TextEdit is occurring:
+
+`TextEdit  9212  harrison  txt       REG        1,4     1705432  30401576 /Applications/TextEdit.app/Contents/MacOS/TextEdit`
