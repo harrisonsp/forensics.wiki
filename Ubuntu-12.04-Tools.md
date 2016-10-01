@@ -61,4 +61,12 @@ On Ubuntu 12.04, the handles "-anp" allow all network configurations to be shown
     tcp        1      0 192.168.185.152:33895   91.189.94.25:80         CLOSE_WAIT  2332/ubuntu-geoip-p
     tcp        0      0 192.168.185.152:43582   192.168.241.3:56603     ESTABLISHED 872/python
 
+Having the process number for network connections is important because it allows the investigator to track down more information about the process maintaining that connection.
+
+## ps
+
+This handy command shows a snapshot of running processes. A forensic analyst should use the command handles that reveal all the running processes with the user running the process. Depending on the platform and distribution, BSD or Unix syntax may be necessary. Refer to the [man page](http://linuxcommand.org/man_pages/ps1.html) for specific instructions.
+
+The command `ps aux` is in BSD syntax and revealed the following about the python process 872 seen above:
+
 
