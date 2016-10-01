@@ -52,3 +52,11 @@ See this link for additional examples: [10 lsof Command Examples](http://www.tec
 The netstat command is useful to discover statistics and information about network activity. It reveals the state of network connections and configuration for the network on the host. This command applies to Windows and *nix operating systems, so it is handy to know.
 
 On Ubuntu 12.04, the handles "-anp" allow all network configurations to be shown with numeric addresses and corresponding process ID numbers. Running the command with sudo privileges gives all output.
+
+`Active Internet connections (servers and established)
+Proto Recv-Q Send-Q Local Address           Foreign Address         State       PID/Program name
+tcp        0      0 127.0.0.1:53            0.0.0.0:*               LISTEN      1302/dnsmasq    
+tcp        0      0 127.0.0.1:631           0.0.0.0:*               LISTEN      780/cupsd       
+tcp        0      0 192.168.185.152:38598   192.168.185.134:10000   ESTABLISHED 2581/netcat     
+tcp        1      0 192.168.185.152:33895   91.189.94.25:80         CLOSE_WAIT  2332/ubuntu-geoip-p
+tcp        0      0 192.168.185.152:43582   192.168.241.3:56603     ESTABLISHED 872/python`
