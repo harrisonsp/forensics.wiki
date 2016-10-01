@@ -45,3 +45,5 @@ This example shows that a python command has an active TCP session on port 55946
 This example shows where the execution of the application TextEdit is occurring:
 
 `TextEdit  9212  harrison  txt       REG        1,4     1705432  30401576 /Applications/TextEdit.app/Contents/MacOS/TextEdit`
+
+See this link for additional examples: [10 lsof Command Examples](http://www.tecmint.com/10-lsof-command-examples-in-linux/)
