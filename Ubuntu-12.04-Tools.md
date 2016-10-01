@@ -1,7 +1,7 @@
 ### Names:
 * cat 
-* lsmod (sudo)
-* lsof -n
+* lsmod
+* lsof
 * netstat -anp
 * ps
 
