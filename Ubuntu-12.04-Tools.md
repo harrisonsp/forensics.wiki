@@ -47,3 +47,10 @@ This example shows where the execution of the application TextEdit is occurring:
 `TextEdit  9212  harrison  txt       REG        1,4     1705432  30401576 /Applications/TextEdit.app/Contents/MacOS/TextEdit`
 
 See this link for additional examples: [10 lsof Command Examples](http://www.tecmint.com/10-lsof-command-examples-in-linux/)
+
+
+## netstat
+
+The netstat command is useful to discover statistics and information about network activity. It reveals the state of network connections and configuration for the network on the host. This command applies to Windows and *nix operating systems, so it is handy to know.
+
+Handles
