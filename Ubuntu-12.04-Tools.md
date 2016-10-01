@@ -42,9 +42,7 @@ This example shows that a python command has an active TCP session on port 55946
 
 `python   909     root    3u     IPv4      17696      0t0      TCP 192.168.185.237:55946->192.168.241.3:56603 (ESTABLISHED)`
 
-This example shows where the execution of the application TextEdit is occurring:
-
-`TextEdit  9212  harrison  txt       REG        1,4     1705432  30401576 /Applications/TextEdit.app/Contents/MacOS/TextEdit`
+The file system location of the open file would be written where the TCP and IP addresses are written above.
 
 See this link for additional examples: [10 lsof Command Examples](http://www.tecmint.com/10-lsof-command-examples-in-linux/)
 
@@ -53,4 +51,4 @@ See this link for additional examples: [10 lsof Command Examples](http://www.tec
 
 The netstat command is useful to discover statistics and information about network activity. It reveals the state of network connections and configuration for the network on the host. This command applies to Windows and *nix operating systems, so it is handy to know.
 
-Handles
+On Ubuntu 12.04, the handles "-anp" allow all network configurations to be shown with numeric addresses and corresponding process ID numbers. Running the command with sudo privileges gives all output.
