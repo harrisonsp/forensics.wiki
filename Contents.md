@@ -1,19 +1,6 @@
 
 * [[The Poor Man's FTP: Netcat|Netcat]]
 * [[Windows Tools | Windows Tools]]
-    * Sysinternal fport
-    * Sysinternals PsLoggedon
-    * Sysinternals Pslist 
-    * Sysinternals psservice
-    * ProcDump 
-    * WindowsXP-KB838079-SupportTools 
-    * Windows 2000 Dump File Verifier dumpchk.exe 
-    * ADPlus
 * [[Linux system tools: Ubuntu 12.04| Ubuntu 12.04 Tools]]
-    * cat 
-    * lsmod
-    * lsof
-    * netstat
-    * ps
 * [[SANS SIFT workstation | SIFT]]
 
