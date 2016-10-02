@@ -21,4 +21,6 @@ This Sysinternals tool allows thorough forensic inspection of processes on a hos
 I recommend using this tool on any modern Windows host. The all-in-one nature makes correlating data collected across the system with various tools much more efficient and ready for almost anything that can be thrown at it.
 
 
+Stay tuned for more about ProcDump and WindowsXP-KB838079-SupportTools!
+
 
