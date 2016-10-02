@@ -1,10 +1,8 @@
-**Note: These are old versions of the tools...like Windows XP old!**
 
-* Intel: fport.exe
-* Sysinternals PsLoggedon version 1.35.0.0
-* Sysinternals Pslist version 1.4
-* Sysinternals psservice version 2.25
-* Sysinternals [ProcDump v8.0](https://technet.microsoft.com/en-us/sysinternals/dd996900.aspx)
+* Intel/McAfee: [Fport.exe](http://www.mcafee.com/us/downloads/free-tools/fport.aspx)
+* Sysinternals: [PsLoggedon](https://technet.microsoft.com/en-us/sysinternals/psloggedon.aspx)
+* Sysinternals: [PsList](https://technet.microsoft.com/en-us/sysinternals/pslist.aspx)
+* Sysinternals: [ProcDump v8.0](https://technet.microsoft.com/en-us/sysinternals/dd996900.aspx)
 * [WindowsXP-KB838079-SupportTools version 6.0.2900.2180](https://support.microsoft.com/en-us/kb/838079)
 
 
