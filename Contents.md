@@ -6,4 +6,5 @@
 
 ##Future tools
 * Wireshark
-* 
+* tcpdstat
+* snort
