@@ -30,6 +30,12 @@ The SANS SIFT 3 workstation is a free download that provides many tools. It is a
 
     `$ sudo apt-get install argus-client`
 
+* Useful tools
+  * tcptrace
+  * tcpflow
+  * diff
+
+
 ##3. Gather Evidence 
 * Transfer Evidence Files to Workstation
   * Use netcat to transfer files from victim host or transfer by trusted removable media
