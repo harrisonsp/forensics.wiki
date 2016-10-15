@@ -30,7 +30,7 @@ The SANS SIFT 3 workstation is a free download that provides many tools. It is a
 
     `$ sudo apt-get install argus-client`
 
-* Useful tools
+* Locate useful tools: (installed on SIFT3)
   * tcptrace
   * tcpflow
   * diff
@@ -40,10 +40,20 @@ The SANS SIFT 3 workstation is a free download that provides many tools. It is a
 * Transfer Evidence Files to Workstation
   * Use netcat to transfer files from victim host or transfer by trusted removable media
   * Hash the files for evidence integrity protection
+  
+  * Individual Files
 
      `$ md5sum <filename>`
 
      `$ sha256sum <filename>`
+
+  * Entire Directory
+
+     `sha256sum * > sha256sums.txt`
+
+     `find "$PWD" -type d | sort | while read dir; do cd "${dir}"; [ ! -f @md5Sum.md5 ] && echo "Processing " "${dir}" || echo "Skipped " "${dir}" " @md5Sum.md5 allready present" ; [ ! -f @md5Sum.md5 ] &&  md5sum * > @md5Sum.md5 ; chmod a=r "${dir}"/@md5Sum.md5 ;done`
+
+     http://askubuntu.com/questions/318530/generate-md5-checksum-for-all-files-in-a-directory
 
 * If this a Live Network Based Evidence investigation, perform those steps. They will not be described here for brevity.
 
@@ -79,6 +89,7 @@ The conclusions drawn from alert data can help focus investigation into session 
 * Pick through the output file to see what sessions may be initiated, established, or reset between hosts.
   * ra filtering may be tricky, but can be very helpful to narrow down the focus
   * Wireshark provides a GUI to view session data with the Statistics >> Conversation options.
+  * The tool tcptrace is an alternative to argus and is simpler to use because it provides output that is easier to view and read.
 
 ##7. Perform Full Content Data analysis
 
