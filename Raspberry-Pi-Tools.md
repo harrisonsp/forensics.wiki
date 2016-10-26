@@ -9,7 +9,9 @@ Chrome------------Chromium
 
   `sudo apt-get install chromium-browser`
 
-Wireshark---------Tshark
+Wireshark---------Wireshark
+
+  `sudo apt-get install wireshark`
 
 Bless-------------Bless
 
