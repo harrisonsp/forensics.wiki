@@ -13,6 +13,12 @@ Wireshark---------Wireshark
 
   `sudo apt-get install wireshark`
 
+  Resource to install and run wireshark, but not as root, having created a new "admin" user. Add the privileges/group as the new user.
+
+  https://bigdanzblog.wordpress.com/2014/11/15/getting-wireshark-to-run-on-raspberry-pi-with-vnc/
+
+  http://www.thegeeky.space/2013/12/how-to-run-wireshark-for-non-root-user-on-linux-debian-ubuntu.html
+
 Bless-------------Bless
 
   `sudo apt-get install bless`
