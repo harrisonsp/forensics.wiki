@@ -20,5 +20,7 @@
 
 ### Bless-------------Bless
 
+  Programmer's calculator used in SANS SIFT3
+
   `sudo apt-get install bless`
 
