@@ -24,3 +24,4 @@
 
   `sudo apt-get install bless`
 
+http://raspberrypi.stackexchange.com/questions/4144/writing-img-file-to-sd-card-from-a-mac
